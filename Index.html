@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>For You 💛</title>
+<style>
+body{
+margin:0;
+background:#000;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+flex-direction:column;
+color:white;
+font-family:Arial;
+text-align:center;
+padding:15px;
+}
+
+iframe{
+width:90%;
+height:50vh;
+border:none;
+border-radius:20px;
+}
+
+#message{
+display:none;
+margin-top:20px;
+font-size:24px;
+white-space:pre-line;
+}
+</style>
+</head>
+
+<body>
+
+<iframe
+src="https://www.youtube.com/embed/mnZJkO-Vb4g"
+allowfullscreen>
+</iframe>
+
+<div id="message"></div>
+
+<script>
+
+const text=`All the best 💥
+You're gonna do great...
+Miracles have a habit of finding you 😉✨`;
+
+setTimeout(()=>{
+document.getElementById("message").style.display="block";
+document.getElementById("message").innerText=text;
+},39000);
+
+</script>
+
+</body>
+</html>
